@@ -1,1 +1,2 @@
-Welcome to the MiniPsem6-VirtualClassroom wiki! I thought it's easier to just attach a report and some snapshots presentation to briefly explain the working of this project, be sure to check em out, thank you!
+Welcome to the MiniPsem6-VirtualClassroom wiki!
+The project file is exported as a ZIP file and I thought it's easier to just attach a report and some snapshots presentation to briefly explain the working of this project, be sure to check em out, thank you!
